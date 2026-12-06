@@ -71,6 +71,7 @@ class MainActivity:ComponentActivity(){
  }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable private fun Gallery(load:()->List<Media>){
  var items by remember{mutableStateOf<List<Media>>(emptyList())};var index by remember{mutableIntStateOf(0)}
  var kept by remember{mutableIntStateOf(0)};var marked by remember{mutableStateOf(listOf<Media>())}
